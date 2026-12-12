@@ -1,0 +1,11 @@
+{
+  "advertisement": {
+    "minimumDelayBetweenInterstitial": 60,
+    "interstitial": {
+      "disable": false,
+      "placements": [
+        { "id": "game_over" }
+      ]
+    }
+  }
+}
